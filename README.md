@@ -20,23 +20,21 @@ Currently open to freelance opportunities and professional collaborations.
 ## Technical Skills
 
 **Languages**
-- HTML5
-- CSS3
-- JavaScript
-- C
+
+\<div align="left">   \<img src="[https://skillicons.dev/icons?i=html,css,js,c](https://skillicons.dev/icons?i=html,css,js,c)" alt="HTML, CSS, JavaScript, C" /> \</div>
 
 **Frameworks & Libraries**
-- React
-- Next.js
-- Tailwind CSS
-- Vite
+
+\<div align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=react,nextjs,tailwind,vite](https://skillicons.dev/icons?i=react,nextjs,tailwind,vite)" alt="React, Next.js, Tailwind CSS, Vite" />
+\</div>
 
 **Tools**
-- Git & GitHub
-- VS Code
-- Figma
-- npm
-- Vercel
+
+\<div align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,figma,npm,vercel](https://skillicons.dev/icons?i=git,github,vscode,figma,npm,vercel)" alt="Git, GitHub, VS Code, Figma, npm, Vercel" />
+\</div>
+
 
 ## Services
 
