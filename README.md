@@ -24,7 +24,7 @@ Currently open to freelance opportunities and professional collaborations.
 **Languages**
 
 <div align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,c" alt="HTML, CSS, JavaScript, C" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,c,bash" alt="HTML, CSS, JavaScript, C, Bash" />
 </div>
 
 **Frameworks & Libraries**
@@ -36,7 +36,7 @@ Currently open to freelance opportunities and professional collaborations.
 **Tools**
 
 <div align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,npm,vercel" alt="Git, GitHub, VS Code, Figma, npm, Vercel" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,npm,vercel,linux" alt="Git, GitHub, VS Code, Figma, npm, Vercel, Linux" />
 </div>
 
 ---
